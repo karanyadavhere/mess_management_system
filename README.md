@@ -4,7 +4,7 @@ A working hostel mess management web application featuring a minimal glassmorphi
 
 ## Portals & Demo Credentials
 
-- **Student Portal** (`#/student-login`): `aarav.sharma` / `student123`
+- **Student Portal** (`#/student-login`): `karan.yadav` / `student123`
 - **Authority Portal** (`#/authority-login`): `warden.mehta` / `warden123`
 - **Management Portal** (`#/management-login`): `webadmin.ops` / `manage123`
 

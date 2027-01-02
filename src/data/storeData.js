@@ -122,13 +122,13 @@ export const SNACK_CATALOG = [
 ]
 
 export const PORTAL_PRESETS = {
-  student: { username: 'aarav.sharma', passcode: 'student123', label: 'Student' },
+  student: { username: 'karan.yadav', passcode: 'student123', label: 'Student' },
   authority: { username: 'warden.mehta', passcode: 'warden123', label: 'Authority' },
   management: { username: 'webadmin.ops', passcode: 'manage123', label: 'Management' },
 }
 
 export const INITIAL_ACCOUNTS = [
-  { id: 'ACC-1', username: 'aarav.sharma', role: 'student', detail: 'Block B · B-204', status: 'Active', lastLogin: 'Today, 09:12 AM' },
+  { id: 'ACC-1', username: 'karan.yadav', role: 'student', detail: 'Block B · B-204', status: 'Active', lastLogin: 'Today, 09:12 AM' },
   { id: 'ACC-2', username: 'priya.nair', role: 'student', detail: 'Block G · G-112', status: 'Active', lastLogin: 'Yesterday' },
   { id: 'ACC-3', username: 'warden.mehta', role: 'authority', detail: 'Mess Committee', status: 'Active', lastLogin: 'Today, 08:45 AM' },
   { id: 'ACC-4', username: 'chef.rajesh', role: 'authority', detail: 'Kitchen Ops', status: 'Active', lastLogin: 'Today, 06:30 AM' },
@@ -136,7 +136,7 @@ export const INITIAL_ACCOUNTS = [
 ]
 
 export const INITIAL_STUDENTS = [
-  { id: 'STU-104', name: 'Aarav Sharma', rollNo: '22CS104', block: 'B', room: 'B-204', status: 'Active', specialSkips: 5, phone: '98765-43210' },
+  { id: 'STU-104', name: 'Karan Yadav', rollNo: '22CS104', block: 'B', room: 'B-204', status: 'Active', specialSkips: 5, phone: '98765-43210' },
   { id: 'STU-108', name: 'Priya Nair', rollNo: '22EC042', block: 'G', room: 'G-112', status: 'Active', specialSkips: 8, phone: '98112-34567' },
   { id: 'STU-115', name: 'Rohan Kulkarni', rollNo: '23ME019', block: 'B', room: 'B-309', status: 'Leave', specialSkips: 10, phone: '98223-45678' },
   { id: 'STU-121', name: 'Ananya Verma', rollNo: '22CS088', block: 'G', room: 'G-205', status: 'Active', specialSkips: 3, phone: '98334-56789' },
@@ -265,7 +265,7 @@ export const INITIAL_NOTIFICATIONS = [
 ]
 
 export const INITIAL_FEEDBACK = [
-  { id: 'FB-1', author: 'aarav.sharma', date: getRelativeDate(-1), meal: 'lunch', rating: 4, tags: ['Fresh & Hot'], comment: 'Dal tasted good; slightly less oil in sabzi would help.' },
+  { id: 'FB-1', author: 'karan.yadav', date: getRelativeDate(-1), meal: 'lunch', rating: 4, tags: ['Fresh & Hot'], comment: 'Dal tasted good; slightly less oil in sabzi would help.' },
   { id: 'FB-2', author: 'priya.nair', date: getRelativeDate(-1), meal: 'dinner', rating: 2, tags: ['Served Cold'], comment: 'Rotis cooled down after 8:45 PM.' },
   { id: 'FB-3', author: 'kabir.mehta', date: getRelativeDate(-2), meal: 'breakfast', rating: 5, tags: ['Great Taste'], comment: 'Fresh chutney and good sambar consistency.' },
 ]

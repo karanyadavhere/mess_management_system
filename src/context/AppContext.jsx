@@ -237,7 +237,7 @@ export function AppProvider({ children }) {
       })
 
     const myVouchers = state.vouchers.filter(
-      (v) => !state.session || v.claimedBy === state.session.username || v.claimedBy === 'aarav.sharma'
+      (v) => !state.session || v.claimedBy === state.session.username || v.claimedBy === 'karan.yadav'
     )
     const spent = myVouchers.reduce((s, v) => s + v.pointsSpent, 0)
     const available = Math.max(0, earned - spent)
@@ -273,9 +273,9 @@ export function AppProvider({ children }) {
         })
       })
 
-      const username = prev.session?.username || 'aarav.sharma'
+      const username = prev.session?.username || 'karan.yadav'
       const spent = prev.vouchers
-        .filter((v) => v.claimedBy === username || v.claimedBy === 'aarav.sharma')
+        .filter((v) => v.claimedBy === username || v.claimedBy === 'karan.yadav')
         .reduce((s, v) => s + v.pointsSpent, 0)
 
       if (earned - spent < cost) {
