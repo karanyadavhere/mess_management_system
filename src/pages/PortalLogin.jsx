@@ -109,9 +109,10 @@ export default function PortalLogin({ role, onNavigate }) {
 
             <MagneticButton
               type="submit"
+              showArrow
               className="w-full py-2.5 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-semibold inline-flex items-center justify-center gap-2"
             >
-              Sign in <ArrowRight className="w-4 h-4" />
+              Sign in
             </MagneticButton>
           </form>
 

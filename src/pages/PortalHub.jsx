@@ -86,10 +86,11 @@ export default function PortalHub({ onNavigate }) {
                     </div>
 
                     <MagneticButton
+                      showArrow
                       onClick={() => onNavigate(portal.hash)}
                       className="w-full py-2.5 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-xs font-semibold inline-flex items-center justify-center gap-2"
                     >
-                      Open Portal <ArrowRight className="w-3.5 h-3.5" />
+                      Open Portal
                     </MagneticButton>
                   </div>
                 </GlowingEdgeCard>

@@ -277,6 +277,41 @@
   transition: transform 0.06s linear;
 }
 
+/* Cursor-position glow effect for interactive CTA buttons */
+.glow-cta-btn {
+  position: relative;
+  overflow: hidden;
+  --glow-x: 50%;
+  --glow-y: 50%;
+}
+
+.glow-cta-spotlight {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    90px circle at var(--glow-x) var(--glow-y),
+    rgba(255, 255, 255, 0.42),
+    rgba(204, 255, 0, 0.18) 45%,
+    transparent 72%
+  );
+  transition: opacity 0.22s ease;
+}
+
+.glow-cta-btn:hover:not(:disabled) .glow-cta-spotlight {
+  opacity: 1;
+}
+
+.glow-cta-arrow {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.glow-cta-btn:hover:not(:disabled) .glow-cta-arrow {
+  transform: translateX(3px);
+}
+
 /* =========================================================
    GLOWING EDGE CARD — POINTER-TRACKING MESH BORDER & GLOW
    ========================================================= */
