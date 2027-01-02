@@ -1,7 +1,7 @@
 import { ArrowRight, BookOpen, ChefHat, GraduationCap, Settings2, ShieldCheck } from 'lucide-react'
 import MagneticButton from '../components/MagneticButton'
 import ThemeToggle from '../components/ThemeToggle'
-import GlowingEdgeCard from '../components/GlowingEdgeCard'
+import MagicBentoCard from '../components/MagicBentoCard'
 
 const PORTALS = [
   {
@@ -71,7 +71,7 @@ export default function PortalHub({ onNavigate }) {
             {PORTALS.map((portal) => {
               const Icon = portal.icon
               return (
-                <GlowingEdgeCard key={portal.id} className="rounded-2xl">
+                <MagicBentoCard key={portal.id} className="rounded-2xl" particleCount={12} spotlightRadius={280}>
                   <div className="p-6 h-full flex flex-col justify-between gap-6">
                     <div>
                       <div className="w-10 h-10 rounded-xl bg-[var(--accent-soft)] text-accent border border-[var(--accent-border)] flex items-center justify-center">
@@ -93,7 +93,7 @@ export default function PortalHub({ onNavigate }) {
                       Open Portal
                     </MagneticButton>
                   </div>
-                </GlowingEdgeCard>
+                </MagicBentoCard>
               )
             })}
           </div>

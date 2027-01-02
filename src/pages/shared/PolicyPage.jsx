@@ -2,7 +2,7 @@ import { ArrowLeft, Award, Coffee, Lock, ScanFace } from 'lucide-react'
 import { useApp } from '../../context/AppContext'
 import { DIET_META, SNACK_CATALOG, WEEKLY_MENU } from '../../data/storeData'
 import ThemeToggle from '../../components/ThemeToggle'
-import GlowingEdgeCard from '../../components/GlowingEdgeCard'
+import MagicBentoCard from '../../components/MagicBentoCard'
 
 export default function PolicyPage({ standalone = false, onBack }) {
   const { policy } = useApp()
@@ -18,7 +18,7 @@ export default function PolicyPage({ standalone = false, onBack }) {
 
       {/* Core Rules */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <GlowingEdgeCard className="rounded-2xl">
+        <MagicBentoCard className="rounded-2xl" particleCount={10}>
           <div className="p-5 h-full">
             <ScanFace className="w-4 h-4 text-accent" />
             <h3 className="mt-3 text-sm font-semibold text-ink">Face-Scan Tracking</h3>
@@ -26,9 +26,9 @@ export default function PolicyPage({ standalone = false, onBack }) {
               No pre-skipping is required. Attendance is logged when you scan at the dining counter. Missing a scan automatically records the meal as skipped.
             </p>
           </div>
-        </GlowingEdgeCard>
+        </MagicBentoCard>
 
-        <GlowingEdgeCard className="rounded-2xl">
+        <MagicBentoCard className="rounded-2xl" particleCount={10}>
           <div className="p-5 h-full">
             <Award className="w-4 h-4 text-accent" />
             <h3 className="mt-3 text-sm font-semibold text-ink">Eligible Meals Only</h3>
@@ -36,9 +36,9 @@ export default function PolicyPage({ standalone = false, onBack }) {
               Only skipped <strong className="text-ink">Paneer</strong> or <strong className="text-ink">Non-Veg</strong> meals earn <strong className="text-ink">+{policy.pointsPerSpecialSkip} pt</strong>. Regular veg skips still update headcount but grant 0 pts.
             </p>
           </div>
-        </GlowingEdgeCard>
+        </MagicBentoCard>
 
-        <GlowingEdgeCard className="rounded-2xl">
+        <MagicBentoCard className="rounded-2xl" particleCount={10}>
           <div className="p-5 h-full">
             <Coffee className="w-4 h-4 text-accent" />
             <h3 className="mt-3 text-sm font-semibold text-ink">Points Cap Rule</h3>
@@ -46,7 +46,7 @@ export default function PolicyPage({ standalone = false, onBack }) {
               Every <strong className="text-ink">{policy.pointsForSnackTiffin} rebate points</strong> redeem for exactly <strong className="text-ink">1 Snack or Tiffin</strong>. Nothing more — no cash, no full-meal refund.
             </p>
           </div>
-        </GlowingEdgeCard>
+        </MagicBentoCard>
       </div>
 
       {/* Non-claimable items */}

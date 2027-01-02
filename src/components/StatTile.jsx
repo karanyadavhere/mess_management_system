@@ -1,11 +1,11 @@
-import GlowingEdgeCard from './GlowingEdgeCard'
+import MagicBentoCard from './MagicBentoCard'
 
 export default function StatTile({ icon: Icon, label, value, hint }) {
   return (
-    <GlowingEdgeCard className="rounded-2xl">
+    <MagicBentoCard className="rounded-2xl" particleCount={8} spotlightRadius={220}>
       <div className="p-4 sm:p-5 h-full">
         <div className="flex items-center justify-between gap-2">
-          <span className="text-[10px] font-mono font-medium uppercase tracking-[0.14em] text-ink-muted">
+          <span className="text-[10px] font-medium uppercase tracking-[0.14em] text-ink-muted">
             {label}
           </span>
           {Icon && (
@@ -19,6 +19,6 @@ export default function StatTile({ icon: Icon, label, value, hint }) {
         </p>
         {hint && <p className="mt-1 text-xs text-ink-muted">{hint}</p>}
       </div>
-    </GlowingEdgeCard>
+    </MagicBentoCard>
   )
 }
