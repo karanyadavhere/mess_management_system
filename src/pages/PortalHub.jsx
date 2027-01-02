@@ -1,6 +1,7 @@
 import { ArrowRight, BookOpen, ChefHat, GraduationCap, Settings2, ShieldCheck } from 'lucide-react'
 import MagneticButton from '../components/MagneticButton'
 import ThemeToggle from '../components/ThemeToggle'
+import GlowingEdgeCard from '../components/GlowingEdgeCard'
 
 const PORTALS = [
   {
@@ -70,29 +71,28 @@ export default function PortalHub({ onNavigate }) {
             {PORTALS.map((portal) => {
               const Icon = portal.icon
               return (
-                <div
-                  key={portal.id}
-                  className="glass rounded-2xl p-6 flex flex-col justify-between gap-6 transition-all hover:border-[var(--glass-border-strong)]"
-                >
-                  <div>
-                    <div className="w-10 h-10 rounded-xl bg-[var(--accent-soft)] text-accent border border-[var(--accent-border)] flex items-center justify-center">
-                      <Icon className="w-5 h-5" />
+                <GlowingEdgeCard key={portal.id} className="rounded-2xl">
+                  <div className="p-6 h-full flex flex-col justify-between gap-6">
+                    <div>
+                      <div className="w-10 h-10 rounded-xl bg-[var(--accent-soft)] text-accent border border-[var(--accent-border)] flex items-center justify-center">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <h2 className="mt-4 text-base font-semibold text-ink">
+                        {portal.title}
+                      </h2>
+                      <p className="mt-1.5 text-xs text-ink-muted leading-relaxed">
+                        {portal.desc}
+                      </p>
                     </div>
-                    <h2 className="mt-4 text-base font-semibold text-ink">
-                      {portal.title}
-                    </h2>
-                    <p className="mt-1.5 text-xs text-ink-muted leading-relaxed">
-                      {portal.desc}
-                    </p>
-                  </div>
 
-                  <MagneticButton
-                    onClick={() => onNavigate(portal.hash)}
-                    className="w-full py-2.5 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-xs font-semibold inline-flex items-center justify-center gap-2"
-                  >
-                    Open Portal <ArrowRight className="w-3.5 h-3.5" />
-                  </MagneticButton>
-                </div>
+                    <MagneticButton
+                      onClick={() => onNavigate(portal.hash)}
+                      className="w-full py-2.5 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-xs font-semibold inline-flex items-center justify-center gap-2"
+                    >
+                      Open Portal <ArrowRight className="w-3.5 h-3.5" />
+                    </MagneticButton>
+                  </div>
+                </GlowingEdgeCard>
               )
             })}
           </div>
