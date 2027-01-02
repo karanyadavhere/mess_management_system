@@ -7,8 +7,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Space Grotesk"', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'monospace'],
+        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        mono: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
       },
       colors: {
         ink: 'var(--text-primary)',
@@ -18,9 +18,9 @@ export default {
         'accent-hover': 'var(--accent-hover)',
         'accent-soft': 'var(--accent-soft)',
         'accent-fg': 'var(--accent-fg)',
-        lime: '#ccff00',
-        emerald: '#10b981',
-        obsidian: '#0c0c0c',
+        coral: '#ff6b4a',
+        amber: '#ffb020',
+        cream: '#fdf8f3',
         'glass-border': 'var(--glass-border)',
       },
     },
